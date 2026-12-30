@@ -1,0 +1,25 @@
+{
+ "name": "미현이네 방정리",
+ "short_name": "미현이네 방정리",
+ "description": "어질러진 방에서 물건을 찾아 상자에 담는 정리 퍼즐 게임. 설치 없이 바로 할 수 있어요.",
+ "lang": "ko",
+ "start_url": "../",
+ "scope": "../",
+ "display": "standalone",
+ "background_color": "#0b2a7a",
+ "theme_color": "#1558dc",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
