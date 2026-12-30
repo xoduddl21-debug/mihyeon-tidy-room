@@ -5,3 +5,7 @@
 게임 하기: https://xoduddl21-debug.github.io/mihyeon-tidy-room/
 
 진행 기록은 게임을 하는 기기의 브라우저에 저장됩니다.
+
+한 번 열어 파일 저장이 끝나면(설정 화면의 "인터넷 없이 하기: 준비 완료") 인터넷 없이도 할 수 있습니다.
+
+글꼴: Jua (SIL Open Font License 1.1, `app/OFL.txt`)
