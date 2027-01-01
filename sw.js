@@ -1,6 +1,6 @@
 // 인터넷 없이도 게임을 할 수 있게 모든 파일을 기기에 저장한다. src/deploy.py가 FILES를 채운다.
 const FILES={
- "index.html": "6576a598114151fb",
+ "index.html": "9b5fffe16c2bb0a4",
  "art4/home.webp": "75415420694142d7",
  "art4/i0.webp": "f4d7d474b632f6e8",
  "art4/i1.webp": "6644ca1e9156c796",
@@ -41,7 +41,7 @@ const FILES={
  "app/icon-512.png": "a8ef08fea3aaca35",
  "app/jua.woff2": "a5b2b7d4c4e19a52",
  "app/manifest.json": "99422a97d5f7af35",
- "app/offline.js": "5f76f5c32e328a6d"
+ "app/offline.js": "e9fac3b430e8dde7"
 };
 const NAME='mihyeon-game',at=p=>new URL(p+'?h='+FILES[p],registration.scope).href;
 const hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('').slice(0,16);
