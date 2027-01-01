@@ -1,6 +1,6 @@
 // 인터넷 없이도 게임을 할 수 있게 모든 파일을 기기에 저장한다. src/deploy.py가 FILES를 채운다.
 const FILES={
- "index.html": "b9dd8f04fc200ae9",
+ "index.html": "6576a598114151fb",
  "art4/home.webp": "75415420694142d7",
  "art4/i0.webp": "f4d7d474b632f6e8",
  "art4/i1.webp": "6644ca1e9156c796",
